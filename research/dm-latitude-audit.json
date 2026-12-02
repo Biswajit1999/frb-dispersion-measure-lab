@@ -1,0 +1,71 @@
+{
+  "source": "data/frb20180916b-analysis.json",
+  "source_catalog_sha256": "d7d375db9a5e2e2503307b733828a5cdd32cd26ded716486905413b6b97fd650",
+  "target_dm": 349.3490751229,
+  "target_b_deg": 3.727840675727299,
+  "full": {
+    "n": 535,
+    "median_dm": 533.1118,
+    "target_percentile": 24.299065420560748
+  },
+  "bins": [
+    {
+      "abs_b_min": 0,
+      "abs_b_max": 10,
+      "all": {
+        "n": 75,
+        "median_dm": 472.7526,
+        "target_percentile": 20
+      },
+      "repeater_records": {
+        "n": 20,
+        "median_dm": 349.51,
+        "target_percentile": 40
+      },
+      "nonrepeater_records": {
+        "n": 55,
+        "median_dm": 584.9489,
+        "target_percentile": 12.727272727272727
+      }
+    },
+    {
+      "abs_b_min": 10,
+      "abs_b_max": 30,
+      "all": {
+        "n": 206,
+        "median_dm": 530.1916,
+        "target_percentile": 26.21359223300971
+      },
+      "repeater_records": {
+        "n": 20,
+        "median_dm": 246.51635,
+        "target_percentile": 60
+      },
+      "nonrepeater_records": {
+        "n": 186,
+        "median_dm": 580.6986999999999,
+        "target_percentile": 22.580645161290324
+      }
+    },
+    {
+      "abs_b_min": 30,
+      "abs_b_max": 90,
+      "all": {
+        "n": 254,
+        "median_dm": 552.5382500000001,
+        "target_percentile": 24.015748031496063
+      },
+      "repeater_records": {
+        "n": 21,
+        "median_dm": 393.3602,
+        "target_percentile": 28.571428571428573
+      },
+      "nonrepeater_records": {
+        "n": 233,
+        "median_dm": 564.9909,
+        "target_percentile": 23.605150214592275
+      }
+    }
+  ],
+  "scope": "Event-weighted descriptive comparisons, not independent-source statistics; survey selection, Galactic disk and repeating-source multiplicity are not corrected. No causal latitude or progenitor inference."
+}
