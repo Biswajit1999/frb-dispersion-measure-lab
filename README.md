@@ -57,3 +57,8 @@ python scripts/render_evidence_page.py
 ### Latitude-stratified catalogue audit
 
 The [recorded audit](research/dm-latitude-audit.json) partitions all 535 retained events by absolute Galactic latitude (0–10°, 10–30°, 30–90°, with lower edges inclusive). Within each band the median DM of repeating-source event records is lower than that of non-repeater records. This is event-weighted and does not account for repeated sources, selection or foreground model errors; it is not a population-level inference. Regenerate with `node scripts/audit_dm_latitude.js`.
+
+
+### Source-weighted DM sensitivity
+
+[Executed source-level audit](research/source-weighted-dm-audit.json) compares event-weighted, first-observation and within-source median estimators, with Galactic latitude and both foreground-model sensitivities. Bootstrap resampling is by source, not burst. The CHIME paper already compares first detections; this is a reproduction with explicit weighting sensitivity. Run `node scripts/audit_source_weighted_dm.cjs`.
